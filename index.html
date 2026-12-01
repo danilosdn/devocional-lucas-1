@@ -1,6 +1,62 @@
 <!doctype html>
 <html lang="pt-BR">
-<meta charset="utf-8">
-<title>Devocional Lucas 1</title>
-<h1>Devocional Lucas 1</h1>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <title>Devocional Lucas 1</title>
+  <style>
+    html,
+    body {
+      margin: 0;
+      overflow: hidden;
+      overscroll-behavior: none;
+      background: #111;
+    }
+
+    .carousel {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      overflow-x: auto;
+      overflow-y: hidden;
+      overscroll-behavior: none;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      touch-action: pan-x;
+    }
+
+    .carousel::-webkit-scrollbar {
+      display: none;
+    }
+
+    .slide {
+      box-sizing: border-box;
+      flex: 0 0 100%;
+      height: 100%;
+      padding: env(safe-area-inset-top) env(safe-area-inset-right)
+        env(safe-area-inset-bottom) env(safe-area-inset-left);
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+
+    .slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-user-drag: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="carousel" aria-label="Devocional Lucas 1. Quatro imagens em sequência." tabindex="0">
+    <div class="slide"><img src="assets/slide-1.png" alt="Lucas 1:37. Para Deus, nada é impossível." width="941" height="1672" fetchpriority="high" draggable="false"></div>
+    <div class="slide"><img src="assets/slide-2.png" alt="Conhecer, crer e testemunhar." width="941" height="1672" draggable="false"></div>
+    <div class="slide"><img src="assets/slide-3.png" alt="Lucas 1. Conhecer, crer e testemunhar." width="941" height="1672" draggable="false"></div>
+    <div class="slide"><img src="assets/slide-4.png" alt="Jornada de fé em três passos." width="941" height="1672" draggable="false"></div>
+  </main>
+</body>
 </html>
